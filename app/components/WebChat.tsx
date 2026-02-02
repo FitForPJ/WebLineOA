@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Bounce, toast } from "react-toastify";
 import WebChatTypingBox from "./WebChatTypingBox";
 import { TextField, Typography } from "@mui/material";
+import WebChatReceivedMessageList from "./WebChatReceivedMessageList";
 
 const WebChat = () => {
   const [message, setMessage] = useState<string>("");
@@ -83,6 +84,7 @@ const WebChat = () => {
           sendMessage(newMessage);
         }}
       />
+      <WebChatReceivedMessageList />
     </div>
   );
 };

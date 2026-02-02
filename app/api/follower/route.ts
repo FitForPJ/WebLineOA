@@ -2,8 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 export async function GET(req :NextRequest) {
   try {
-    console.log(req)
-   
+  
     const res = await fetch(
       "https://api.line.me/v2/bot/followers/ids",
       {
